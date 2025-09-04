@@ -1,0 +1,11 @@
+{
+  "rubySize": 0.7,
+  "hideRuby": false,
+  "sourceModeRendering": true,
+  "insertFullWidthMark": true,
+  "emphasisDot": "・",
+  "enablePerNote": false,
+  "modifyRubyCharacter": true,
+  "startRubyCharacter": "＜",
+  "endRubyCharacter": "＞"
+}

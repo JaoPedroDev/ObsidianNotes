@@ -1,0 +1,158 @@
+lista de Mods:
+- [x] Advancement Plaques
+- [x] Alex's Delight
+- [x] Alex's Mobs
+- [x] Anomaly
+- [x] Apollyon
+- [x] AppleSkin
+- [x] Architectury
+- [x] Armor Set Bonuses
+- [x] Ars Nouveau
+- [x] Arthropod Phobia Expansions
+- [x] Backpacked
+- [x] Balm
+- [ ] Better Title Screen
+- [x] BetterZombieAi
+- [x] BewareTheRain
+- [x] Biomes O' Plenty
+- [x] Boiled One Reimagined
+- [x] Bookshelf
+- [x] Born in Chaos
+- [x] Camera Overhaul
+- [x] Cardiac
+- [x] Cave Dust
+- [x] Chat Heads
+- [x] Citadel
+- [x] Cloth Config v10 API
+- [x] Clumps
+- [x] Collective
+- [x] Comforts
+- [x] Connected Glass
+- [x] CoroUtil
+- [x] CraftPresence
+- [x] CrashExploitFixer
+- [x] Critters and Companions
+- [ ] Cupboard utilities
+- [x] Curios API
+- [x] Decorative Blocks
+- [x] Deep Dark: Regrowth
+- [x] Double Doors
+- [x] Drip Sounds
+- [x] Dungeons Enhanced
+- [ ] Dynamic Lights **REPLACED** - Lucent
+- [x] Eating Animation
+- [x] Embeddium
+- [x] Embeddium Extra
+- [x] Emotecraft
+- [x] EnchantmentDescriptions
+- [x] Ender Trigon
+- [x] Entity Model Features
+- [x] Entity Texture Features
+- [x] EntityCulling
+- [x] Euphoria Patcher
+- [x] Explorer's Compass
+- [x] Exposure
+- [x] Exposure Catalog
+- [x] Eyes in the Darkness
+- [ ] FTB Library
+- [ ] FTB Quests
+- [ ] FTB Teams
+- [ ] FTB XMod Compat
+- [ ] FancyMenu
+- [x] Farmer's Delight
+- [x] Farmer's Respite
+- [x] Ferrite Core
+- [x] Framework
+- [x] FullGrownCropMarker
+- [x] Fusion
+- [x] GeckoLib 4
+- [x] GeckoLibIrisCompat
+- [x] Geophilic Reforged
+- [x] Gravestone Mod
+- [x] HT's TreeChop
+- [x] HammerLib
+- [x] Healing Campfire
+- [x] Horror Element Mod
+- [x] Iam Music Player
+- [x] Iceberg
+- [x] ImmediatelyFast
+- [x] Immersive Aircraft
+- [x] Improvable Skills
+- [x] Improved Mobs Mod
+- [x] InControl
+- [x] Jade
+- [x] Journeymap
+- [ ] Konkrete
+- [ ] Kotlin for Forge
+- [x] Leon's Spooky Music
+- [x] LeonsDyeableJackolanterns
+- [x] Load My F\*\*\*ing Tags
+- [x] Lootr
+- [x] Lunar
+- [x] MCEF \(Minecraft Chromium Embedded Framework\)
+- [x] Macaw's Bridges
+- [x] Macaw's Doors
+- [x] Macaw's Fences and Walls
+- [x] Macaw's Trapdoors
+- [x] Macaw's Windows
+- [x] Melody
+- [x] Memory Leak Fix
+- [x] Mindful Darkness
+- [x] ModernFix
+- [x] MrCrayfish's Furniture Mod: Refurbished
+- [x] Nether's Delight
+- [x] Noisium
+- [x] Not Enough Recipe Book
+- [x] Nyf's Spiders
+- [x] OctoLib
+- [x] Oculus
+- [x] Otyacraft Engine
+- [x] Paraglider
+- [x] Placebo
+- [x] Player Animator
+- [x] Polymorph
+- [ ] Presence Footsteps \(Forge\) **REPLACED** - Sounds
+- [x] Puzzles Lib
+- [x] REI Plugin Compatibilities
+- [x] Relics
+- [x] Roughly Enough Items \(REI\)
+- [x] SecurityCraft
+- [x] Sons of Sins
+- [x] Sound Physics Remastered
+- [x] Spooky Paintings
+- [x] Stardew Fishing
+- [x] Starlight
+- [x] Structure Gel API
+- [x] SuperMartijn642's Core Lib
+- [x] Surveillance Package
+- [x] TenshiLib
+- [x] TerraBlender
+- [x] The End of Herobrine
+- [x] The Graveyard
+- [x] The Knocker
+- [x] The Man From The Fog
+- [x] The Midnight Lurker
+- [x] Timeless & Classics Guns: Zero
+- [x] Toast Control
+- [x] Tom's Simple Storage Mod
+- [x] TrashSlot
+- [x] Traveler's Backpack
+- [x] Tree Harvester
+- [x] True Darkness
+- [x] Undead\_revamp2
+- [x] UniLib
+- [x] Variant Tools and Weaponry \ Extra Weapons
+- [x] Vein Mining
+- [x] WI Zoom
+- [x] WebDisplays
+- [x] What Are They Up To
+- [x] Wither Spawn Animation
+- [x] Withering Heights: Revamped Wither
+- [x] cave\_dweller
+- [x] dixta's Armory
+- [x] gml\-4\.0\.9\-all
+- [x] mcef\-cache
+- [x] mcef\-libraries
+- [x] spookytrees
+- [x] wegotrunnners
+

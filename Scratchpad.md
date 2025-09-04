@@ -1,0 +1,3 @@
+Hi, I'm João Pedro, a 24-year-old aspiring Full-Stack developer from Brazil. I’ve been diving deep into React.js and Spring Boot, always looking for new challenges that push me to level up my skills. Coding and problem-solving are what drive me. I love breaking things down, figuring out how they work, and building something better.
+
+I’m also really into Linux and the open-source world. I enjoy messing around with different distros, tweaking my setup, and exploring all the cool stuff Free and Open Source Software has to offer. There’s something awesome about the open-source community—people sharing knowledge, collaborating, and building great software together. It’s a big part of what keeps me motivated as a developer.

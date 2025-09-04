@@ -1,0 +1,252 @@
+{
+  "main": {
+    "id": "e1890269674d1181",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d00b3817a7b6323",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "907331d7fb0be673",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Impressoras.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Impressoras"
+            }
+          },
+          {
+            "id": "c6a26c167ce10fb9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Teoria Musical.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Teoria Musical"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5019df7d6b72ea1c",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb932c631813c836",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2f36a867307452fd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byModifiedTime",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2050c9f11ed73d1b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "eba876e77aa47617",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 343,
+    "collapsed": true
+  },
+  "right": {
+    "id": "7ca40d0127b28eef",
+    "type": "split",
+    "children": [
+      {
+        "id": "0296bd3abdd5f189",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9acae9dff3223724",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Japanese Notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Japanese Notes"
+            }
+          },
+          {
+            "id": "128f022014a976ad",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Japanese Notes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Japanese Notes"
+            }
+          },
+          {
+            "id": "e5467e4474c3723f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a8d89483e83a1d64",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Japanese Notes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Japanese Notes"
+            }
+          },
+          {
+            "id": "fab6c2e22775a1a9",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "marp-slides:Show Slide Preview": false,
+      "obsidian-kanban:Create new board": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
+    }
+  },
+  "active": "c6a26c167ce10fb9",
+  "lastOpenFiles": [
+    "Impressoras.md",
+    "Teoria Musical.md",
+    "Projects/Little Witch/Little Witch Kanban.md",
+    "Slide - Video TrendsIT.md",
+    "Curriculo TI.md",
+    "Curriculo Desenvolvedor.md",
+    "Japonês/Yotsuba to! Notes.md",
+    "Japonês/Japonês - Adjetivos.md",
+    "Japonês/Japonês - Verbos.md",
+    "Japonês/Japonês - 30 Dias.md",
+    "J.md",
+    "Japonês",
+    "Projects/Little Witch",
+    "Things to Learn for Game Development.md",
+    "SnakeGame.md",
+    "Untitled Kanban.md",
+    "Spring Boot.md",
+    "Scratchpad.md",
+    "Untitled Kanban 1.md",
+    "Crazy Terror.md",
+    "Game Development Things to Learn.md",
+    "Projects/GMTK 2025 GAME JAM/GMTK 2025 GAME JAM.md",
+    "Projects/GMTK 2025 GAME JAM/Autopoiesis Kanban.md",
+    "Crafting System.md",
+    "Projects/GMTK 2025 GAME JAM",
+    "message.md",
+    "Projects/TrendsIT - Rede Social/Rede Social.md",
+    "Injeção de dependências.md",
+    "Spring Framework.md",
+    "Projects/TrendsIT - Rede Social",
+    "Slide - Video TrendsIT.html",
+    "Marp Slides",
+    "Images/Pasted image 20250218235624.png",
+    "Images",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/_style.css",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/blackboard.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/boardmarker-black.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/boardmarker-blue.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/boardmarker-green.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/boardmarker-orange.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/boardmarker-purple.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/boardmarker-red.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/boardmarker-yellow.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img/chalk-blue.png",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/img",
+    "export/Slide - Video TrendsIT/plugin/chalkboard/plugin (copy).js",
+    "Projects/Spring Boot - Blog API/Banco de Dados.canvas"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "CHROME_PATH": "",
+  "ThemePath": "",
+  "EnableHTML": false,
+  "MathTypesettings": "mathjax",
+  "HTMLExportMode": "bare",
+  "EXPORT_PATH": "/home/jaopedrodev/Downloads/Marp/",
+  "EnableSyncPreview": true,
+  "EnableMarkdownItPlugins": false
+}

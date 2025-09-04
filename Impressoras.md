@@ -1,0 +1,4 @@
+- ## Epson EcoTank L3250
+	- Valor: [R$1.199,00](https://www.amazon.com.br/Multifuncional-Epson-EcoTank-L3250-Colorida/dp/B098YHFT9S)
+	- Número de impressões: 4.500 páginas em preto e 7.500 páginas coloridas
+	- Valor kit tintas de reposição: [R$189,00](https://www.amazon.com.br/Garrafas-Tinta-Original-Epson-EcoTank/dp/B09JKXGSLG)
